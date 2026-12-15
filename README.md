@@ -71,4 +71,14 @@ The Domain Controller and pfSense were well protected (filtered ports), while th
 - Apply the recommendations and re-scan to compare results.
 
 ## Screenshots
-(Add screenshots of each scan here)
+### 1. Network Discovery
+![Network discovery](00-network-discovery.png)
+
+### 2. pfSense Scan
+![pfSense scan](01-pfsense-scan.png)
+
+### 3. Windows 11 (Splunk) Scan
+![Windows 11 scan](02-windows11-scan.png)
+
+### 4. Domain Controller Scan
+![Domain Controller scan](03-domain-controller-scan.png)
