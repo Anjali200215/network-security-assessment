@@ -1,0 +1,13 @@
+# Nmap 7.99 scan initiated Tue Dec 15 15:39:09 2026 as: /usr/lib/nmap/nmap -sn -oN network-discovery.txt 10.0.1.0/24
+Nmap scan report for pfSense.Ecore.local (10.0.1.1)
+Host is up (0.040s latency).
+MAC Address: 08:00:27:EB:4B:B8 (Oracle VirtualBox virtual NIC)
+Nmap scan report for 10.0.1.2
+Host is up (0.034s latency).
+MAC Address: 08:00:27:FB:25:2B (Oracle VirtualBox virtual NIC)
+Nmap scan report for 10.0.1.10
+Host is up (0.041s latency).
+MAC Address: 08:00:27:F4:41:93 (Oracle VirtualBox virtual NIC)
+Nmap scan report for 10.0.1.101
+Host is up.
+# Nmap done at Tue Dec 15 15:39:13 2026 -- 256 IP addresses (4 hosts up) scanned in 3.27 seconds
